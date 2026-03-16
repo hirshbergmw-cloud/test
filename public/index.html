@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <canvas id="particles"></canvas>
+
+  <div class="hero">
+    <div class="glow-ring"></div>
+    <div class="content">
+      <p class="label">Welcome to the</p>
+      <h1 class="title">
+        <span class="word" style="--i:0">Visual</span>
+        <span class="word gradient-text" style="--i:1">Demo</span>
+        <span class="word" style="--i:2">Lab</span>
+      </h1>
+      <p class="subtitle">Node.js · CSS · Pure magic</p>
+      <div class="cta-row">
+        <button class="btn btn-primary" onclick="pulse(this)">Launch ✦</button>
+        <button class="btn btn-ghost" onclick="pulse(this)">Explore →</button>
+      </div>
+    </div>
+  </div>
+
+  <section class="cards">
+    <div class="card" style="--accent:#7c3aed">
+      <div class="card-icon">⚡</div>
+      <h3>Fast</h3>
+      <p>Zero build step. Instant reload.</p>
+      <div class="card-shimmer"></div>
+    </div>
+    <div class="card" style="--accent:#0ea5e9">
+      <div class="card-icon">🎨</div>
+      <h3>Beautiful</h3>
+      <p>CSS animations that don't hold back.</p>
+      <div class="card-shimmer"></div>
+    </div>
+    <div class="card" style="--accent:#10b981">
+      <div class="card-icon">🛠</div>
+      <h3>Simple</h3>
+      <p>Express + static files. That's it.</p>
+      <div class="card-shimmer"></div>
+    </div>
+  </section>
+
+  <div class="orbit-scene">
+    <div class="orbit orbit-1"><div class="dot"></div></div>
+    <div class="orbit orbit-2"><div class="dot"></div></div>
+    <div class="orbit orbit-3"><div class="dot"></div></div>
+    <div class="core"></div>
+  </div>
+
+  <footer>
+    <span class="blink">●</span> SCRUM-12 · demo running on Node.js
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
